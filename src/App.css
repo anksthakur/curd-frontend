@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.wrapper{
+    max-width: 1430px;
+    margin: 0 auto; 
+    padding: 0 10px;
+}
+/* .active {
+      font-weight: bold;
+      color: blue;
+    } */
